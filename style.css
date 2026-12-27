@@ -1,0 +1,94 @@
+ body {
+     margin: 0;
+     font-family: Arial, sans-serif;
+ }
+
+ .header {
+     display: flex;
+     flex: wrap;
+     justify-content: space-between;
+     padding: 25px;
+     background-color: rgb(161, 186, 221);
+
+ }
+
+ .page {
+     display: grid;
+     grid-template-columns: 200px 1fr;
+     grid-template-areas: "side main";
+     min-height: 150vh;
+ }
+
+ .categories {
+     display: grid;
+     flex-direction: row;
+     gap: 35px;
+     padding: 15px;
+     grid-area: side;
+ }
+
+ .main {
+     grid-area: main;
+ }
+
+ .banner {
+     background: rgb(11, 184, 63);
+     color: white;
+     text-align: center;
+     padding: 20px;
+ }
+
+ .course-container {
+     display: grid;
+     grid-template-columns: repeat(3, 1fr);
+     gap: 20px;
+     padding: 20px;
+ }
+
+ .course-card {
+     width: 100%;
+     min-height: 200px;
+     padding: 15px;
+     border: 1px solid;
+     border-radius: 10px;
+     box-sizing: border-box;
+
+ }
+
+ .course-card img {
+     width: 100%;
+     height: 300px;
+     object-fit: cover;
+     border-radius: 10px;
+
+ }
+
+ .course-card h3 {
+     text-align: center;
+ }
+
+ .badge {
+     position: absolute;
+     top: 5px;
+     right: 5px;
+     background: rgb(95, 12, 12);
+     color: white;
+     padding: 5px;
+ }
+
+
+ .join-btn {
+     display: block;
+     position: fixed;
+     bottom: 20px;
+     right: 20px;
+     background: purple;
+     color: white;
+     padding: 10px;
+     z-index: 20;
+ }
+
+
+ ``` The 150vh minimum height is intentional for the scrolling demo. Remove it when building the real site. The fixed sidebar and three-column grid are desktop practice examples;
+ responsive layouts will be covered separately. ## 12. GitHub push For an existing Git repository with a configured remote: ```bash git add . git commit -m "Session 6 - CSS Grid and Positions"
+ git push ``` ## Homework - Move the sidebar to the right. - Create four equal course columns. - Move 50% OFF to the bottom-left corner. - Test the sticky header and fixed button by scrolling.
